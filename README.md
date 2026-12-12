@@ -21,37 +21,12 @@ I am seeking entry-level Data Analyst opportunities where I can apply analytical
 
 ## 📊 Featured Projects
 
-### 1. StreamFlix – Content Analytics
-**Tech stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, Power BI, Microsoft Excel
+1. **[StreamFlix – Content Analytics](./StreamFlix-Content-Analytics/README.md)** – Streaming engagement, content performance, subscriber insights, and churn analysis.
+2. **[IndiaKart – E-Commerce Analytics](./IndiaKart-Ecommerce-Analytics/README.md)** – E-commerce revenue, order performance, customer insights, returns, and inventory analysis.
+3. **[NexaTel – Customer Churn Analytics](./NexaTel-Customer-Churn-Analytics/README.md)** – Telecom churn, retention, customer value, service quality, and campaign analysis.
+4. **[Statistical Analysis – Online vs. Traditional Study Methods](./Statistical-Study-Methods-Analysis/README.md)** – Survey analysis using R, Python, Chi-Square, ANOVA, and Wilcoxon tests.
 
-- Analyzed streaming platform data to understand viewing trends, content performance, subscriber behavior, and churn patterns.
-- Calculated business KPIs including watch hours, churn rate, completion rate, ARPU, and watchlist conversion.
-- Developed interactive dashboards covering genre performance, subscriber insights, device usage, customer engagement, and content investment.
-- **Outcome:** Identified opportunities to improve subscriber retention, increase content engagement, and support data-driven content investment decisions.
-
-### 2. IndiaKart – E-Commerce Analytics
-**Tech stack:** Microsoft Excel, Python, Pandas, NumPy, Matplotlib, Seaborn
-
-- Performed data cleaning, data quality checks, and exploratory data analysis on e-commerce datasets.
-- Calculated key KPIs including GMV, net revenue, average order value, cancellation rate, and inventory availability.
-- Developed an interactive Excel dashboard covering revenue trends, category performance, customer insights, operations, and inventory status.
-- **Outcome:** Identified business trends, highlighted operational risks, and provided actionable recommendations through data-driven reporting.
-
-### 3. NexaTel – Customer Churn Analytics
-**Tech stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, Power BI, Microsoft Excel
-
-- Analyzed telecom customer data to understand churn patterns, customer behavior, subscription trends, and reasons for customer cancellations.
-- Calculated churn rate, retention rate, ARPU, CLV, and revenue lost to churn.
-- Created interactive Power BI dashboards to track customer churn, revenue, service quality, customer segments, and retention performance.
-- **Outcome:** Identified factors affecting customer churn and suggested ways to improve customer retention, service quality, and business performance.
-
-### 4. Statistical Analysis – Online vs. Traditional Study Methods
-**Tech stack:** R, Python, Statistical Analysis, Data Visualization
-
-- Conducted quantitative analysis of survey data using R and Python.
-- Applied data cleaning, exploratory data analysis, and descriptive statistics.
-- Used Chi-Square, ANOVA, and Wilcoxon tests to compare online and traditional study methods.
-- **Outcome:** Delivered data-driven insights to support evidence-based decisions.
+> Each project page currently contains its project overview, business questions, tools, analysis workflow, and suggested structure. Notebooks, executed code, dashboards, and validated results will be added as the corresponding work files are available.
 
 ## 🎓 Education
 
